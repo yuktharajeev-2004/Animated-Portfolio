@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yuktha Animated Portfolio</title>
+<meta name="description" content="Portfolio of an aspiring data analyst: about, education, skills, featured projects and contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500..800&family=Plus+Jakarta+Sans:wght@400..700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<canvas id="net" aria-hidden="true"></canvas>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><i id="bar"></i></div>
+
+<div class="navbar">
+  <nav class="pill" aria-label="Main">
+    <a class="brand" href="#top" aria-label="Back to top"><b id="mono">YR</b><span data-bind="name">Yuktha Rajeev</span></a>
+    <a class="l" href="#about">About</a><a class="l" href="#skills">Skills</a><a class="l" href="#projects">Projects</a><a class="l" href="#contact">Contact</a>
+    <button class="theme" id="theme" type="button" aria-label="Toggle light and dark theme">Theme</button>
+  </nav>
+</div>
+
+<main class="wrap" id="top">
+
+  <div class="hero">
+    <div>
+      <div class="status rise" style="--d:.1s"><i class="dot"></i> Open to entry-level data analyst roles</div>
+      <h1 class="big" id="headline" aria-label="Turning raw data into clear decisions.">Turning raw data into <span class="grad">clear decisions.</span></h1>
+      <div class="typed rise" style="--d:.9s"><span id="typed">Aspiring Data Analyst</span><i class="caret"></i></div>
+      <p class="lede rise" style="--d:1.05s">BCA graduate with ongoing data analytics training. I clean, query and visualize data in Python, SQL, Tableau and Power BI, and I am ready to start as a fresher.</p>
+      <div class="cta rise" style="--d:1.2s">
+        <a class="btn primary mag" href="#projects">View featured projects <span class="arr">&rarr;</span></a>
+        <a class="btn mag" href="#contact">Get in touch</a>
+      </div>
+      <div class="stats rise" style="--d:1.35s">
+        <div class="stat"><b data-count="4">0</b><span>Featured projects</span></div>
+        <div class="stat"><b data-count="9">0</b><span>Skill categories</span></div>
+        <div class="stat"><b data-count="16" data-suffix="+">0</b><span>Tools and languages</span></div>
+      </div>
+    </div>
+
+    <div class="stage rise" style="--d:.5s" id="stage">
+      <div class="blob" aria-hidden="true"></div>
+      <div class="portrait">
+        <div class="ring" aria-hidden="true"></div>
+        <div class="photo" id="photoBox"><img src="./Yuktha Rajeev.png" alt="Yuktha Rajeev"></div>        
+        <div class="orbit" aria-hidden="true">
+          <span class="orb o1">Python</span><span class="orb o2">SQL</span><span class="orb o3">Power BI</span><span class="orb o4">Tableau</span>
+        </div>
+        <div class="tag-card"><b data-bind="name">Yuktha Rajeev</b><small>Aspiring Data Analyst</small><span class="avail-pill"><i class="dot"></i> Open to work</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ticker" aria-label="Tools I work with"><div class="track" id="track"></div></div>
+
+  <section id="about">
+    <div class="sec-head pre"><span class="eyebrow">About me</span><h2>Curious about data, <span class="grad">trained to make it useful.</span></h2></div>
+    <div class="about">
+      <div class="text pre">
+        <p>I am a <strong>Bachelor of Computer Application (BCA) graduate</strong> currently completing <strong>data analytics training</strong>. My goal is to work as a data analyst who turns messy datasets into answers a team can act on.</p>
+        <p>My toolkit covers <strong>Python and SQL</strong> for working with data, <strong>Tableau and Power BI</strong> for storytelling, and a base in <strong>machine learning</strong> and <strong>Flask</strong> web development. That mix lets me take a project from raw data to a working, shareable product.</p>
+        <p>I am starting my career as a fresher and I learn fast. I want a team where I can contribute from day one and keep growing.</p>
+      </div>
+      <div class="facts pre" style="--d:.1s">
+        <div class="edu" aria-label="Education">
+          <div class="card spot now"><span class="k">Present</span><h3>Data Analytics Training</h3><p>Hands-on training in data cleaning, analysis, SQL, visualization and reporting.</p><span class="tag warm">In progress</span></div>
+          <div class="card spot"><span class="k">Education</span><h3>Bachelor of Computer Application (BCA)</h3><p>Foundation in programming, databases, web technologies and software development.</p><span class="tag">Graduated</span></div>
+        </div>
+        <div class="duo">
+          <div class="card spot"><span class="k">Career goal</span><h3>Aspiring Data Analyst</h3><p>Analyze real business data and deliver clear dashboards and insights.</p></div>
+          <div class="card spot"><span class="k">Experience</span><h3>Fresher</h3><p>Eager for an entry-level role or internship, with four hands-on projects.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="sec-head pre"><span class="eyebrow">Skills</span><h2>The toolkit, <span class="grad">by category.</span></h2><p>Everything I use to collect, query, visualize and present data.</p></div>
+    <div class="skills" id="skillGrid"></div>
+  </section>
+
+  <section id="projects">
+    <div class="sec-head pre"><span class="eyebrow">Featured projects</span><h2>Four things <span class="grad">I have built.</span></h2><p>From battery analytics to a full study platform, each project turns data and code into something people can use.</p></div>
+    <div class="projects">
+
+      <article class="proj spot pre" data-tilt>
+        <div class="art" aria-hidden="true">
+          <svg viewBox="0 0 300 170" preserveAspectRatio="xMidYMid meet"><rect class="t" x="85" y="52" width="120" height="58" rx="12"/><rect class="f" x="205" y="70" width="11" height="22" rx="3"/><rect class="w charge" x="93" y="60" width="104" height="42" rx="7"/><path class="s flow" d="M20 146 L70 128 L110 138 L160 112 L210 122 L280 94"/></svg>
+        </div>
+        <div class="pbody">
+          <span class="eyebrow">Project 01</span>
+          <h3>VoltSense</h3><p class="sub">EV Battery Health Monitor</p>
+          <p class="d">Tracks the condition of an electric vehicle battery and turns raw readings into health indicators that are easy to read at a glance.</p>
+          <ul><li>Analyzes battery data to follow health over time</li><li>Surfaces trends with clear charts</li></ul>
+          <div class="chips"><span class="chip">Python</span><span class="chip">Machine Learning</span><span class="chip">Data Visualization</span></div>
+          <div class="foot"><a href="https://github.com/yuktharajeev-2004/VoltSense-EV-Battery-Health-Monitor" target="_blank" rel="noopener noreferrer">View on GitHub <span class="arr">&rarr;</span></a></div>
+        </div>
+      </article>
+
+      <article class="proj spot pre" data-tilt style="--d:.1s">
+        <div class="art" aria-hidden="true">
+          <svg viewBox="0 0 300 170" preserveAspectRatio="xMidYMid meet"><circle class="w sun" cx="96" cy="64" r="22"/><g class="cloud"><path class="f" opacity=".9" d="M120 104 a24 24 0 0 1 8 -46 a32 32 0 0 1 62 6 a22 22 0 0 1 2 40 z"/></g><path class="s flow" d="M20 146 C60 116 90 142 130 126 S210 102 280 118"/></svg>
+        </div>
+        <div class="pbody">
+          <span class="eyebrow">Project 02</span>
+          <h3>Weather Prediction</h3><p class="sub">Web Application</p>
+          <p class="d">A web app that predicts weather from data, so a user can enter inputs and get a forecast in the browser.</p>
+          <ul><li>Prediction model served through a web interface</li><li>Simple form-based experience</li></ul>
+          <div class="chips"><span class="chip">Python</span><span class="chip">Flask</span><span class="chip">Machine Learning</span><span class="chip">HTML/CSS</span></div>
+          <div class="foot"><a href="https://github.com/yuktharajeev-2004/Weather-Prediction-Python" target="_blank" rel="noopener">View on GitHub <span class="arr">&rarr;</span></a></div>
+        </div>
+      </article>
+
+      <article class="proj spot pre" data-tilt>
+        <div class="art" aria-hidden="true">
+          <svg viewBox="0 0 300 170" preserveAspectRatio="xMidYMid meet"><rect class="t" x="66" y="28" width="168" height="114" rx="14"/><path class="t" d="M66 56 H234"/>
+            <rect class="cell" style="--n:0" x="80" y="70" width="28" height="20" rx="5"/><rect class="cell" style="--n:1" x="114" y="70" width="28" height="20" rx="5"/><rect class="cell" style="--n:2" x="148" y="70" width="28" height="20" rx="5"/><rect class="cell" style="--n:3" x="182" y="70" width="28" height="20" rx="5"/>
+            <rect class="cell" style="--n:4" x="80" y="98" width="28" height="20" rx="5"/><rect class="cell" style="--n:5" x="114" y="98" width="28" height="20" rx="5"/><rect class="cell" style="--n:6" x="148" y="98" width="28" height="20" rx="5"/><rect class="cell" style="--n:7" x="182" y="98" width="28" height="20" rx="5"/></svg>
+        </div>
+        <div class="pbody">
+          <span class="eyebrow">Project 03</span>
+          <h3>Futuresta</h3><p class="sub">Internship and Workshop Management System</p>
+          <p class="d">A system to organize internships and workshops in one place, from listings and registrations to participant records.</p>
+          <ul><li>Manages programs, participants and records</li><li>Database-backed web application</li></ul>
+          <div class="chips"><span class="chip">Flask</span><span class="chip">MySQL</span><span class="chip">HTML/CSS</span></div>
+          <div class="foot"><a href="https://github.com/yuktharajeev-2004/Futuresta-Internship-And-Workshop-Management-System" target="_blank" rel="noopener">View on GitHub <span class="arr">&rarr;</span></a></div>
+        </div>
+      </article>
+
+      <article class="proj spot pre" data-tilt style="--d:.1s">
+        <div class="art" aria-hidden="true">
+          <svg viewBox="0 0 300 170" preserveAspectRatio="xMidYMid meet"><path class="t" d="M150 30 C120 18 90 20 68 28 V104 C90 96 120 94 150 106 C180 94 210 96 232 104 V28 C210 20 180 18 150 30 Z"/><path class="t" d="M150 30 V106"/><path class="s ln" d="M84 48 H134"/><path class="s ln" d="M84 62 H134" style="animation-delay:.3s"/><path class="s ln" d="M84 76 H120" style="animation-delay:.6s"/><path class="pg" d="M150 30 C180 20 210 22 232 28 V104 C210 96 180 94 150 106 Z"/><rect class="t" x="82" y="132" width="136" height="10" rx="5"/><rect class="g prog" x="82" y="132" width="136" height="10" rx="5"/></svg>
+        </div>
+        <div class="pbody">
+          <span class="eyebrow">Project 04</span>
+          <h3>Mentora</h3><p class="sub">An Online Study Platform</p>
+          <p class="d">An online platform that brings study material and learning together, designed to make studying simple and organized.</p>
+          <ul><li>Structured learning content in one place</li><li>Clean, easy-to-use web interface</li></ul>
+          <div class="chips"><span class="chip">Flask</span><span class="chip">MySQL</span><span class="chip">HTML/CSS</span></div>
+          <div class="foot"><a href="#" data-link="proj4" target="_blank" rel="noopener">View on GitHub <span class="arr">&rarr;</span></a></div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact spot pre">
+      <div class="lead">
+        <span class="eyebrow">Contact</span>
+        <h2>Let's work with <span class="grad">data together.</span></h2>
+        <p>I am looking for my first data analyst role. Send me an email or find my profiles below.</p>
+      </div>
+      <div class="mail">
+        <span class="mail-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg></span>
+        <div class="mail-t"><span class="k">Email me</span><a class="addr" id="mailAddr" href="#">yuktharajeev2004@gmail.com</a></div>
+        <button class="mini" id="mailCopy" type="button">Copy email</button>
+      </div>
+      <div class="tiles" id="tiles"></div>
+      <p class="avail"><i class="dot"></i> Available for entry-level roles and internships</p>
+    </div>
+  </section>
+
+  <footer><span>&copy; <span id="yr"></span> <span data-bind="name">Your Name</span>. Aspiring Data Analyst.</span><span>Built with HTML, CSS and JavaScript</span></footer>
+</main>
+<script src="assets/script.js"></script>
+</body>
+</html>
