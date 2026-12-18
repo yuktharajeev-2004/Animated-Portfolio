@@ -5,8 +5,8 @@ var CONFIG = {
   email: "yuktharajeev2004@gmail.com",
   github: "https://github.com/yuktharajeev-2004",
   linkedin: "https://www.linkedin.com/in/yuktha-rajeev-1993ba41b",
-  naukri: "https://www.naukri.com/mnjuser/profile",
-  indeed: "https://profile.indeed.com/",
+  naukri: "https://www.naukri.com/mnjuser/profile?id=&altresid",
+  indeed: "https://profile.indeed.com/?hl=en_IN&co=IN&from=gnav-homepage",
   projects: {
     proj1: "https://github.com/yuktharajeev-2004/VoltSense-EV-Battery-Health-Monitor",
     proj2: "https://github.com/yuktharajeev-2004/Weather-Prediction-Python",
@@ -245,3 +245,4 @@ var SKILLS = [
   }
   window.addEventListener("scroll", onScroll, { passive: true }); onScroll();
 })();
+
